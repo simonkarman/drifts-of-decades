@@ -2,7 +2,7 @@
 
 > Greatness is just a moment in the drift.
 
-> **Current status:** Design complete. Starting Milestone 1 — Layer Engine.
+> **Current status:** Milestones 1–5 complete. Layer Engine, World & LoD, Noise Layers, Derived Layers, Canvas Viewport all implemented. Starting Milestone 6 — Rich Layers.
 
 
 

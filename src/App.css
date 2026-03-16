@@ -1,0 +1,6 @@
+/* App.css — minimal reset for Drifts of Decades */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}

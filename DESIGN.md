@@ -2,7 +2,9 @@
 
 > Greatness is just a moment in the drift.
 
-## 1. Vision
+> **Current status:** Design complete. Starting Milestone 1 — Layer Engine.
+
+
 
 Drifts of Decades is an **infinitely explorable procedural world**. The world is built from a layered generation system where higher-level layers (forests, settlements, rivers) depend on lower-level layers (landmass, temperature, humidity). The map is explored freely by panning and zooming.
 
